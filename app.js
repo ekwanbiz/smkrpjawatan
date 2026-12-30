@@ -102,7 +102,6 @@ document.addEventListener('keydown', e => {
 $('cari').oninput = lukisSenarai;
 $('borang').onsubmit = e => { e.preventDefault(); $('cari').blur(); };
 $('tukar').onclick = e => { e.stopPropagation(); laluan(location.pathname); papar(null); panel(true); };
-$('cetak').onclick = () => print();
 addEventListener('popstate', ikutAlamat);
 
 try {

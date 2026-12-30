@@ -28,7 +28,7 @@ with sync_playwright() as p:
     h.fill('#cari', 'zzzz'); assert 'Tiada nama' in h.inner_text('#bil')
     h.fill('#cari', 'khairul ikh'); assert h.locator('#senarai a').count() == 1
     h.click('#senarai a'); assert h.url.endswith('?id=117')
-    assert h.locator('#minggu').count() == 0
+    assert h.locator('#minggu').count() == 0 and h.locator('#cetak').count() == 0
     assert h.inner_text('#guru-bertugas .t') == '11–15 Jan 2027'
     assert h.locator('section .ms').count() == h.locator('section').count() and h.inner_text('section .ms') == 'm/s'
     if gambar: h.screenshot(path=gambar/'2.png'); h.screenshot(path=gambar/'3.png', full_page=True); h.pdf(path=gambar/'c.pdf', format='A4')
