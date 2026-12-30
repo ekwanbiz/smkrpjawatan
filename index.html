@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Jawatan Guru 2027</title>
+<meta name="claude:search" content="Laman semak jawatan guru 2027. Taip atau pilih nama untuk melihat jawatan, minggu bertugas dan rujukan muka surat Buku Pengurusan. Tema kuning dan biru gelap ikut logo sekolah.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Semak jawatan dan tugas guru bagi tahun 2027.">
+<meta name="theme-color" content="#FBFF00">
+<link rel="icon" href="./ikon.png">
+<link rel="apple-touch-icon" href="./ikon.png">
+<link rel="stylesheet" href="./gaya.css">
+</head>
+<body class="muka">
+<div id="pilih">
+ <main>
+  <p class="besar" aria-hidden="true">2027</p>
+  <img class="logo" src="./logo.png" alt="Logo SMK Rantau Panjang, Klang" width="124" height="124">
+  <p class="sekolah">SMK Rantau Panjang</p>
+  <h1>Jawatan Guru 2027</h1>
+  <div id="pemilih">
+   <button id="buka" type="button" aria-expanded="false" aria-controls="panel" disabled><span id="buka-teks">Memuatkan nama…</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+   <div id="panel" hidden>
+    <form id="borang" role="search"><input id="cari" type="search" aria-label="Cari nama" placeholder="Cari nama" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form>
+    <ul id="senarai"></ul>
+    <p id="bil" role="status"></p>
+   </div>
+  </div>
+  <noscript>Sila hidupkan JavaScript dalam pelayar untuk guna laman ini.</noscript>
+ </main>
+</div>
+
+<div id="hasil" hidden>
+ <header class="kepala"><div class="dalam">
+  <div class="alat"><button id="tukar" type="button">Tukar nama</button><img src="./logo.png" alt="" width="52" height="52"><button id="cetak" type="button">Cetak / PDF</button></div>
+  <h1 id="nama" tabindex="-1"></h1>
+  <p id="sesi"></p>
+  <div class="tajuk"><h2>Jawatan utama</h2><span class="ms">m/s</span></div>
+  <ul id="utama"></ul>
+ </div></header>
+ <main>
+  <nav id="pintas" aria-label="Lompat ke bahagian"></nav>
+  <div id="bahagian"></div>
+  <aside class="kod"><h2>Maksud kod muka surat (m/s)</h2>
+   <dl><dt>PP</dt><dd>Pengurusan</dd><dt>K</dt><dd>Kurikulum</dd><dt>HEM</dt><dd>Hal Ehwal Murid</dd><dt>KK</dt><dd>Kokurikulum</dd><dt>L</dt><dd>Lampiran</dd></dl>
+   <p>Contoh: PP14 ialah muka surat 14, bahagian Pengurusan. Jika ada perbezaan, ikut Buku Pengurusan 2027.</p></aside>
+ </main>
+</div>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
