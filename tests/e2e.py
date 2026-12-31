@@ -48,6 +48,9 @@ with sync_playwright() as p:
     h.goto(url + '?id=9999'); h.wait_for_selector('#buka:enabled'); assert h.is_visible('#pilih')
     h.set_viewport_size({'width': 1280, 'height': 800}); h.goto(url + '?id=117'); h.wait_for_selector('#hasil:not([hidden])')
     if gambar: h.screenshot(path=gambar/'4.png'); h.click('#tukar'); h.screenshot(path=gambar/'5.png')
+    # Ikon apabila laman ditambah ke skrin utama telefon.
+    m = h.request.get(url + 'app.webmanifest').json(); assert m['name'] == 'RP Jawatan Guru'
+    for fail in [i['src'] for i in m['icons']] + ['ikon-180.png']: assert h.request.get(url + fail).ok, fail
     assert not ralat, ralat
     h.route('**/jawatan.json', lambda r: r.abort()); h.goto(url); h.wait_for_function("document.getElementById('buka').textContent.includes('tidak dapat')")
     b.close()
